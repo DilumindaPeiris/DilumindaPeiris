@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="234" height="28" role="img" aria-label="PORTFOLIO: DILUMINDA.ME">
+  <title>PORTFOLIO: DILUMINDA.ME</title>
+  <g shape-rendering="crispEdges">
+    <rect width="108" height="28" fill="#555555"/>
+    <rect x="108" width="126" height="28" fill="#E82C7C"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <!-- Globe icon -->
+    <g transform="translate(10, 7) scale(0.58)" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"/>
+      <line x1="2" y1="12" x2="22" y2="12"/>
+      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+    </g>
+    <text transform="scale(.1)" x="635" y="175" fill="#ffffff" font-weight="normal">PORTFOLIO</text>
+    <text transform="scale(.1)" x="1710" y="175" fill="#ffffff" font-weight="bold">DILUMINDA.ME</text>
+  </g>
+</svg>

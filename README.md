@@ -5,9 +5,9 @@
 <br/>
 
 <div align="center">
-  <a href="https://www.diluminda.me/"><img src="https://img.shields.io/badge/PORTFOLIO-DILUMINDA.ME-E82C7C?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/diluminda-peiris/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:thelgedilu@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY%20HI-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.diluminda.me/"><img src="./badges/portfolio.svg" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/diluminda-peiris/"><img src="./badges/linkedin.svg" alt="LinkedIn"/></a>
+  <a href="mailto:thelgedilu@gmail.com"><img src="./badges/email.svg" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=DilumindaPeiris&label=PROFILE%20VIEWS&color=E82C7C&style=for-the-badge" alt="Profile views"/>
 </div>
 
@@ -18,8 +18,8 @@
 
 > Full-Stack Developer, DevOps & Mobile Engineer, and **Computer Science undergraduate @ NSBM Green University**. I turn ideas into polished, scalable products with clean code and modern dark-mode design.
 
-- 💻 **Building:** full-stack web apps (MERN) and Flutter mobile apps
-- ☁️ **Focus:** DevOps, cloud and shipping reliable software
+- 💻 **Building:** full-stack web apps (MERN / TypeScript) and Flutter mobile apps
+- ☁️ **Focus:** DevOps, CI/CD pipelines, cloud, and shipping reliable software
 - 🎨 **Co-founder:** [Creative Dep](https://www.diluminda.me/), crafting brand identities and digital platforms
 
 <img src="./divider.svg" width="100%" alt=""/>
@@ -28,24 +28,36 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>📋 SyncBoard</h3>
-      Full-stack Agile Kanban task-management platform.<br/><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+    <td width="50%" valign="top">
+      <h3>🎬 <a href="https://github.com/SLAash-Maxx/CineGo">CineGo</a></h3>
+      Full-stack cinema ticket booking system with seat selection and booking management.<br/><br/>
+      <img src="./badges/javascript.svg" alt="JavaScript"/>
+      <img src="./badges/react.svg" alt="React"/>
+      <img src="./badges/nodejs.svg" alt="Node.js"/>
+      <img src="./badges/mongodb.svg" alt="MongoDB"/>
     </td>
-    <td width="33%" valign="top">
-      <h3>🍔 Uni Bite</h3>
-      Campus food pre-ordering app with kiosk-based top-up wallets.<br/><br/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+    <td width="50%" valign="top">
+      <h3>📋 <a href="https://github.com/DilumindaPeiris/syncboard-client">SyncBoard</a></h3>
+      Full-stack Agile Kanban task-management platform with role-based access.<br/><br/>
+      <img src="./badges/react.svg" alt="React"/>
+      <img src="./badges/nodejs.svg" alt="Node.js"/>
+      <img src="./badges/mongodb.svg" alt="MongoDB"/>
     </td>
-    <td width="33%" valign="top">
-      <h3>💘 Minggle</h3>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍔 <a href="https://github.com/SLAash-Maxx/UniBite">UniBite</a></h3>
+      Campus food pre-ordering app digitizing university dining with quick order tracking.<br/><br/>
+      <img src="./badges/flutter.svg" alt="Flutter"/>
+      <img src="./badges/dart.svg" alt="Dart"/>
+      <img src="./badges/firebase.svg" alt="Firebase"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💘 <a href="https://github.com/SLAash-Maxx/Project-Minggle">Minggle</a></h3>
       Mobile dating app. I engineered the <b>Privacy Zone</b> geo-blocking and led core UI design.<br/><br/>
-      <img src="https://img.shields.io/badge/Mobile-E82C7C?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
+      <img src="./badges/flutter.svg" alt="Flutter"/>
+      <img src="./badges/dart.svg" alt="Dart"/>
+      <img src="./badges/figma.svg" alt="Figma"/>
     </td>
   </tr>
 </table>
@@ -56,9 +68,9 @@
 
 <div align="center">
   <p><b>Languages & Frameworks</b></p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,cs,html,css,react,flutter,tailwind,nodejs,express,dotnet,mongodb,firebase&perline=14" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cs,dart,html,css,react,flutter,tailwind,nodejs,express,dotnet,mongodb,firebase&perline=8" alt="Languages and Frameworks" />
   <p><b>Tools & Cloud</b></p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,figma&perline=6" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,mysql,vscode,figma&perline=8" alt="Tools and Cloud" />
 </div>
 
 <img src="./divider.svg" width="100%" alt=""/>
@@ -68,17 +80,13 @@
 <table align="center" border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=DilumindaPeiris&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=C9D1D9&icon_color=E82C7C&title_color=E82C7C" alt="GitHub stats" height="175px"/>
+      <img src="https://github-readme-stats.shion.dev/api?username=DilumindaPeiris&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=C9D1D9&icon_color=E82C7C&title_color=E82C7C" alt="GitHub stats" height="180px"/>
     </td>
     <td align="center">
-      <img src="https://streak-stats.demolab.com/?user=DilumindaPeiris&theme=radical&hide_border=true&background=0D1117&ring=E82C7C&fire=E82C7C&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=C9D1D9" alt="GitHub streak" height="175px"/>
+      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=DilumindaPeiris&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&text_color=C9D1D9&title_color=E82C7C" alt="Top Languages" height="180px"/>
     </td>
   </tr>
 </table>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DilumindaPeiris&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&text_color=C9D1D9&title_color=E82C7C" alt="Top Languages" />
-</div>
 
 <br/>
 

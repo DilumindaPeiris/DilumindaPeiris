@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="28" role="img" aria-label="EMAIL: SAY HI">
+  <title>EMAIL: SAY HI</title>
+  <g shape-rendering="crispEdges">
+    <rect width="78" height="28" fill="#555555"/>
+    <rect x="78" width="76" height="28" fill="#D14836"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <!-- Mail icon -->
+    <g transform="translate(10, 7) scale(0.58)" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <path d="M22 6l-10 7L2 6"/>
+    </g>
+    <text transform="scale(.1)" x="485" y="175" fill="#ffffff" font-weight="normal">EMAIL</text>
+    <text transform="scale(.1)" x="1160" y="175" fill="#ffffff" font-weight="bold">SAY HI</text>
+  </g>
+</svg>
